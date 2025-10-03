@@ -1,7 +1,7 @@
 # Store Front
 
 ### DummyJSON link
-*`https://dummyjson.com/docs/products`
+`https://dummyjson.com/docs/products`
 
 ***
 
