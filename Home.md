@@ -1,7 +1,12 @@
 # Store Front
 
 ### Figma link
+
+* Design
 https://www.figma.com/design/V7xYAQwR7WYyfOyuqwG0tu/Store-Front?node-id=0-1&t=TyQ02GfurZpGGcbe-1
+
+* Code dokumentation
+https://www.figma.com/board/d2pvsVdBvuZjPmiedQv02t/Code-dokumentation?node-id=0-1&t=Z3IU4lAUTJ4luHMv-1
 
 ***
 
